@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reabilitação Total · Clínica de Fisioterapia em Brasília desde 2004</title>
+<meta name="description" content="Fisioterapia, hidroterapia em piscina aquecida e tratada com ozônio, Pilates, RPG e acupuntura na Asa Norte, Brasília. Desde 2004 cuidando de cada paciente como único.">
+<meta name="theme-color" content="#0E2519">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 34'%3E%3Cpath d='M0 34 15 4 30 34Z' fill='%238BD13A'/%3E%3Cpath d='M15 4h30L30 34Z' fill='%232E9118'/%3E%3Cpath d='M30 34 45 4 60 34Z' fill='%238BD13A'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Outfit:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ============ ALTÍMETRO (progresso lateral) ============ -->
+<aside class="altimeter" aria-hidden="true">
+  <span class="alt-label">ALT.</span>
+  <div class="alt-track"><span class="alt-fill"></span>
+    <i class="alt-tri" style="--p:0"></i><i class="alt-tri down" style="--p:.5"></i><i class="alt-tri" style="--p:1"></i>
+  </div>
+  <span class="alt-read"><b class="alt-num">0000</b> m</span>
+  <span class="alt-stage">Base</span>
+</aside>
+
+<!-- ============ HEADER ============ -->
+<header class="nav" id="nav">
+  <a href="#inicio" class="brand" aria-label="Reabilitação Total — início">
+    <svg class="mark" viewBox="0 0 60 34" aria-hidden="true"><path d="M0 34 15 4 30 34Z" class="t1"/><path d="M15 4h30L30 34Z" class="t2"/><path d="M30 34 45 4 60 34Z" class="t3"/></svg>
+    <span class="brand-name">Reabilitação<em>Total</em></span>
+  </a>
+  <nav class="menu" id="menu" aria-label="Principal">
+    <a href="#trilhas">Trilhas</a>
+    <a href="#especialidades">Especialidades</a>
+    <a href="#agua">Hidroterapia</a>
+    <a href="#estrutura">A clínica</a>
+    <a href="#historia">História</a>
+    <a href="#convenios">Convênios</a>
+    <a href="#visita">Visita</a>
+    <button class="btn btn-lime menu-cta" data-open-form>Agendar avaliação</button>
+  </nav>
+  <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+</header>
+
+<main>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="inicio" data-stage="Base" data-alt="0">
+  <svg class="topo" id="topo" preserveAspectRatio="none" aria-hidden="true"></svg>
+  <div class="hero-inner">
+    <div class="hero-copy">
+      <p class="eyebrow reveal"><span class="dot"></span>Clínica de Fisioterapia · Asa Norte, Brasília · desde 2004</p>
+      <h1 class="split">Da primeira <em>sustentação</em> à próxima corrida.</h1>
+      <p class="lead reveal">Três triângulos contam a nossa história: o apoio, o passo e a corrida. Há mais de 20 anos, a Reabilitação Total acompanha cada etapa dessa subida — com fisioterapia, hidroterapia, Pilates, RPG e acupuntura sob o mesmo teto.</p>
+      <div class="hero-ctas reveal">
+        <button class="btn btn-lime magnetic" data-open-form>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg> Agendar pelo WhatsApp
+        </button>
+        <a href="#trilhas" class="btn btn-ghost">Encontrar minha trilha <span aria-hidden="true">↓</span></a>
+      </div>
+    </div>
+
+    <div class="tri-stage" id="triStage" aria-label="Apoio, passo e corrida">
+      <figure class="tri up t-a"><img src="assets/img/pos-operatorio.jpg" alt="Fisioterapeuta avaliando joelho em pós-operatório"><figcaption><b>01</b> Apoio</figcaption></figure>
+      <figure class="tri down t-b"><img src="assets/img/hero-joelho.jpg" alt="Fisioterapeuta trabalhando a mobilidade do joelho de um paciente"><figcaption><b>02</b> Passo</figcaption></figure>
+      <figure class="tri up t-c"><img src="assets/img/esporte.jpg" alt="Paciente em alongamento guiado para retorno ao esporte"><figcaption><b>03</b> Corrida</figcaption></figure>
+      <span class="tri-ring" aria-hidden="true"></span>
+    </div>
+  </div>
+
+  <ul class="hero-stats">
+    <li class="reveal"><b class="count" data-to="20" data-suffix="+">0</b><span>anos de cuidado individualizado</span></li>
+    <li class="reveal"><b class="count" data-to="3">0</b><span>andares com elevador e acessibilidade</span></li>
+    <li class="reveal"><b class="count" data-to="40" data-suffix="+">0</b><span>convênios e planos atendidos</span></li>
+    <li class="reveal"><b class="count" data-to="12">0</b><span>especialidades integradas</span></li>
+  </ul>
+</section>
+
+<!-- ============ FAIXA ============ -->
+<div class="ribbon" aria-hidden="true">
+  <div class="ribbon-track">
+    <span>Fisioterapia ortopédica</span><i>▲</i><span>Hidroterapia</span><i>▼</i><span>Pilates</span><i>▲</i><span>RPG</span><i>▼</i><span>Acupuntura</span><i>▲</i><span>Saúde pélvica</span><i>▼</i><span>Gestantes</span><i>▲</i><span>Vestibular</span><i>▼</i><span>ATM</span><i>▲</i><span>Home care</span><i>▼</i>
+    <span>Fisioterapia ortopédica</span><i>▲</i><span>Hidroterapia</span><i>▼</i><span>Pilates</span><i>▲</i><span>RPG</span><i>▼</i><span>Acupuntura</span><i>▲</i><span>Saúde pélvica</span><i>▼</i><span>Gestantes</span><i>▲</i><span>Vestibular</span><i>▼</i><span>ATM</span><i>▲</i><span>Home care</span><i>▼</i>
+  </div>
+</div>
+
+<!-- ============ TRILHAS ============ -->
+<section class="trails" id="trilhas" data-stage="Trilhas" data-alt="180">
+  <div class="sec-head">
+    <p class="kicker reveal">▲ Trilhas de cuidado</p>
+    <h2 class="split">Toda recuperação tem um ponto de partida. <em>Qual é o seu?</em></h2>
+    <p class="sec-sub reveal">Escolha o momento que você está vivendo. Mostramos como a equipe conduz cada etapa — e quais recursos da clínica entram no seu plano.</p>
+  </div>
+
+  <div class="trail-picker reveal" role="tablist" aria-label="Escolha sua trilha" id="trailPicker"></div>
+
+  <div class="trail-panel" id="trailPanel" role="tabpanel" aria-live="polite">
+    <div class="trail-media">
+      <img id="trailImg" src="assets/img/gestante.jpg" alt="">
+      <span class="trail-index" id="trailIndex">01</span>
+      <span class="trail-timer"><i id="trailTimer"></i></span>
+    </div>
+    <div class="trail-body">
+      <p class="trail-tag" id="trailTag"></p>
+      <h3 id="trailTitle"></h3>
+      <p id="trailText"></p>
+      <ol class="trail-steps" id="trailSteps"></ol>
+      <div class="trail-chips" id="trailChips"></div>
+      <button class="btn btn-dark" id="trailCta" data-open-form>Começar esta trilha <span aria-hidden="true">→</span></button>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ESPECIALIDADES ============ -->
+<section class="index" id="especialidades" data-stage="Especialidades" data-alt="420">
+  <div class="sec-head light">
+    <p class="kicker reveal">▼ Especialidades</p>
+    <h2 class="split">Doze caminhos. <em>Uma única equipe</em> olhando para você.</h2>
+  </div>
+  <ol class="spec-list" id="specList"></ol>
+  <figure class="spec-float" id="specFloat" aria-hidden="true"><img src="" alt=""></figure>
+</section>
+
+<!-- ============ ÁGUA ============ -->
+<section class="water" id="agua" data-stage="Água" data-alt="610">
+  <img class="water-img" src="assets/img/piscina.jpg" alt="Piscina de hidroterapia aquecida e coberta da Reabilitação Total">
+  <canvas class="water-canvas" id="waterCanvas" aria-hidden="true"></canvas>
+  <div class="water-shade"></div>
+  <div class="water-copy">
+    <p class="kicker reveal">▲ Hidroterapia</p>
+    <h2 class="split">Na água, o corpo pesa menos. <em>A recuperação também.</em></h2>
+    <p class="reveal">Nossa piscina terapêutica é aquecida, coberta e tratada com ozônio — um ambiente que reduz o impacto nas articulações, relaxa a musculatura e permite começar o movimento antes de ele ser possível em solo.</p>
+    <ul class="water-facts reveal">
+      <li><b>Aquecida</b><span>temperatura terapêutica para relaxar e mobilizar</span></li>
+      <li><b>Coberta</b><span>sessões o ano todo, sem depender do clima</span></li>
+      <li><b>Ozônio</b><span>tratamento da água com menos química agressiva</span></li>
+    </ul>
+    <p class="water-hint reveal" aria-hidden="true"><span class="hint-dot"></span>Toque ou passe o cursor sobre a água</p>
+  </div>
+</section>
+
+<!-- ============ ELEVADOR ============ -->
+<section class="lift" id="estrutura" data-stage="Estrutura" data-alt="790">
+  <div class="sec-head">
+    <p class="kicker reveal">▼ A clínica por dentro</p>
+    <h2 class="split">Três andares de cuidado. <em>Suba com a gente.</em></h2>
+    <p class="sec-sub reveal">Aperte um botão do painel e visite cada ambiente da Reabilitação Total — fotos reais da nossa estrutura, com elevador e banheiro adaptado para receber todos com segurança.</p>
+  </div>
+
+  <div class="lift-wrap reveal">
+    <div class="lift-panel" role="group" aria-label="Painel do elevador">
+      <div class="lift-display" aria-live="polite">
+        <span class="lift-arrow" id="liftArrow">▲</span>
+        <span class="lift-code" id="liftCode">R</span>
+        <span class="lift-name" id="liftName">Recepção</span>
+      </div>
+      <div class="lift-buttons" id="liftButtons"></div>
+      <p class="lift-note">♿ Elevador · banheiro adaptado</p>
+    </div>
+
+    <div class="lift-cabin">
+      <div class="lift-frame">
+        <img id="liftImg" src="assets/img/recepcao.jpg" alt="Recepção da clínica">
+        <div class="door left"></div><div class="door right"></div>
+      </div>
+      <p class="lift-caption" id="liftCaption">Recepção acolhedora, pensada para que você seja recebido pelo nome.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HISTÓRIA ============ -->
+<section class="story" id="historia" data-stage="História" data-alt="960">
+  <div class="sec-head light">
+    <p class="kicker reveal">▲ Desde 2004</p>
+    <h2 class="split">Começou numa sala. <em>Virou um prédio inteiro</em> de cuidado.</h2>
+  </div>
+
+  <div class="profile" id="profile">
+    <svg viewBox="0 0 1200 360" preserveAspectRatio="none" class="profile-svg" aria-hidden="true">
+      <defs><linearGradient id="pg" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#8BD13A" stop-opacity=".28"/><stop offset="1" stop-color="#8BD13A" stop-opacity="0"/></linearGradient></defs>
+      <path class="profile-area" d="M0 330 L120 300 L220 318 L330 250 L420 268 L520 200 L620 222 L720 150 L820 170 L930 90 L1010 112 L1100 40 L1200 60 L1200 360 L0 360Z" fill="url(#pg)"/>
+      <path class="profile-line" id="profileLine" d="M0 330 L120 300 L220 318 L330 250 L420 268 L520 200 L620 222 L720 150 L820 170 L930 90 L1010 112 L1100 40 L1200 60"/>
+    </svg>
+    <ol class="waypoints">
+      <li style="--x:10%;--y:83%"><b>2004</b><span>Uma sala e um sonho: a fisioterapeuta Leila Freitas abre as portas da Reabilitação Total.</span></li>
+      <li style="--x:35%;--y:66%"><b>Crescer</b><span>A hidroterapia começa em outro endereço, enquanto a procura só aumenta.</span></li>
+      <li style="--x:61%;--y:40%"><b>Unir</b><span>Tudo passa a funcionar sob o mesmo teto — piscina, ginásio, Pilates, RPG e acupuntura.</span></li>
+      <li style="--x:91%;--y:11%"><b>Hoje</b><span>Três andares, equipe multidisciplinar e a mesma essência do primeiro dia.</span></li>
+    </ol>
+  </div>
+
+  <div class="founder">
+    <figure class="founder-img reveal"><img src="assets/img/clinica.jpg" alt="Sala de atendimento da Reabilitação Total"></figure>
+    <div class="founder-copy">
+      <p class="kicker reveal">A essência</p>
+      <blockquote class="reveal">A clínica cresceu, ganhou andares e especialidades. O que não mudou foi o princípio: <em>cada paciente é único</em> — e merece um tratamento pensado só para ele.</blockquote>
+      <p class="founder-sign reveal">O princípio de <b>Leila de Freitas</b> · fisioterapeuta e fundadora</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONVÊNIOS ============ -->
+<section class="plans" id="convenios" data-stage="Convênios" data-alt="1120">
+  <div class="plans-grid">
+    <div class="plans-head">
+      <p class="kicker reveal">▼ Convênios</p>
+      <h2 class="split">Seu plano já faz parte <em>da subida?</em></h2>
+      <p class="sec-sub reveal">Atendemos mais de 40 convênios, planos de autogestão e embaixadas — além de atendimento particular. Digite o nome do seu plano para conferir.</p>
+      <label class="plan-search reveal">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+        <input type="search" id="planInput" placeholder="Ex.: Saúde Caixa, Amil, STF-Med…" autocomplete="off" aria-label="Buscar convênio">
+      </label>
+      <p class="plan-result" id="planResult" aria-live="polite">A cobertura pode variar por especialidade. Confirme a sua no WhatsApp.</p>
+    </div>
+    <ul class="plan-cloud" id="planCloud"></ul>
+  </div>
+</section>
+
+<!-- ============ VISITA ============ -->
+<section class="visit" id="visita" data-stage="Visita" data-alt="1290">
+  <div class="visit-info">
+    <p class="kicker reveal">▲ Venha nos visitar</p>
+    <h2 class="split">Asa Norte, <em>716.</em></h2>
+    <div class="status reveal" id="openStatus"><span class="led"></span><span class="status-text">Verificando horário…</span></div>
+    <dl class="visit-list">
+      <div class="reveal"><dt>Endereço</dt><dd>SCLRN 716, Bloco B, Loja 07<br>Asa Norte · Brasília/DF</dd></div>
+      <div class="reveal"><dt>Horário</dt><dd>Segunda a sexta<br>07h às 20h</dd></div>
+      <div class="reveal"><dt>Telefones</dt><dd><a href="tel:+556133497178">(61) 3349-7178</a><br><a href="#" data-open-form>(61) 98101-7093 · WhatsApp</a></dd></div>
+      <div class="reveal"><dt>E-mail</dt><dd><a href="mailto:reabilitacaototal@gmail.com">reabilitacaototal@gmail.com</a></dd></div>
+    </dl>
+    <div class="visit-ctas reveal">
+      <a class="btn btn-dark" href="https://www.google.com/maps/search/?api=1&query=SCLRN+716+Bloco+B+Asa+Norte+Bras%C3%ADlia" target="_blank" rel="noopener">Traçar rota <span aria-hidden="true">↗</span></a>
+      <a class="btn btn-outline" href="https://www.instagram.com/reabilitacaototal/" target="_blank" rel="noopener">@reabilitacaototal</a>
+    </div>
+  </div>
+  <div class="visit-map reveal">
+    <iframe title="Mapa da Reabilitação Total" src="https://www.google.com/maps?q=SCLRN+716+Bloco+B+Asa+Norte+Bras%C3%ADlia+DF&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    <span class="map-pin" aria-hidden="true"><svg viewBox="0 0 60 34"><path d="M0 34 15 4 30 34Z" class="t1"/><path d="M15 4h30L30 34Z" class="t2"/><path d="M30 34 45 4 60 34Z" class="t3"/></svg></span>
+  </div>
+</section>
+
+<!-- ============ CUME ============ -->
+<section class="summit" id="cume" data-stage="Cume" data-alt="1500">
+  <img class="summit-img" src="assets/img/montanha.jpg" alt="" aria-hidden="true">
+  <div class="summit-copy">
+    <svg class="summit-mark" viewBox="0 0 60 34" aria-hidden="true"><path d="M0 34 15 4 30 34Z" class="t1"/><path d="M15 4h30L30 34Z" class="t2"/><path d="M30 34 45 4 60 34Z" class="t3"/></svg>
+    <h2 class="split">O cume não é o fim. <em>É o seu dia a dia de volta.</em></h2>
+    <p class="reveal">Responda quatro perguntas rápidas e fale direto com a nossa equipe no WhatsApp. A gente cuida do resto.</p>
+    <button class="btn btn-lime btn-xl magnetic reveal" data-open-form><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg> Agendar minha avaliação</button>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="foot">
+  <div class="foot-top">
+    <a href="#inicio" class="brand">
+      <svg class="mark" viewBox="0 0 60 34" aria-hidden="true"><path d="M0 34 15 4 30 34Z" class="t1"/><path d="M15 4h30L30 34Z" class="t2"/><path d="M30 34 45 4 60 34Z" class="t3"/></svg>
+      <span class="brand-name">Reabilitação<em>Total</em></span>
+    </a>
+    <p>Desde 2004 possibilitando uma melhor qualidade de vida ao paciente.</p>
+  </div>
+  <div class="foot-cols">
+    <div><h4>Navegue</h4><a href="#trilhas">Trilhas</a><a href="#especialidades">Especialidades</a><a href="#agua">Hidroterapia</a><a href="#estrutura">A clínica</a></div>
+    <div><h4>Contato</h4><a href="tel:+556133497178">(61) 3349-7178</a><a href="#" data-open-form>(61) 98101-7093</a><a href="mailto:reabilitacaototal@gmail.com">reabilitacaototal@gmail.com</a></div>
+    <div><h4>Redes</h4><a href="https://www.instagram.com/reabilitacaototal/" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/clinicareabilitacaototal" target="_blank" rel="noopener">Facebook</a></div>
+  </div>
+  <p class="foot-legal">© <span id="year">2026</span> Reabilitação Total · Clínica de Fisioterapia · SCLRN 716, Bloco B, Loja 07 · Asa Norte, Brasília/DF</p>
+</footer>
+
+<!-- ============ WHATSAPP FLUTUANTE ============ -->
+<button class="wa-float" data-open-form aria-label="Agendar pelo WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>
+  <span class="wa-tip">Agende pelo WhatsApp</span>
+</button>
+
+<!-- ============ MODAL FORMULÁRIO ============ -->
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-card">
+    <button class="modal-close" data-close aria-label="Fechar">×</button>
+
+    <form id="leadForm" novalidate>
+      <div class="m-head">
+        <div class="m-progress" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <p class="m-step-label"><span id="stepNum">1</span> de 4</p>
+      </div>
+
+      <!-- Passo 1 -->
+      <fieldset class="m-step is-active" data-step="1">
+        <legend id="modalTitle">O que trouxe você até a Reabilitação Total?</legend>
+        <div class="opts" id="optTrail">
+          <label><input type="radio" name="motivo" value="Dor ou lesão ortopédica"><span>Dor ou lesão ortopédica</span></label>
+          <label><input type="radio" name="motivo" value="Pré ou pós-operatório"><span>Pré ou pós-operatório</span></label>
+          <label><input type="radio" name="motivo" value="Gestação ou pós-parto"><span>Gestação ou pós-parto</span></label>
+          <label><input type="radio" name="motivo" value="Retorno ao esporte"><span>Retorno ao esporte</span></label>
+          <label><input type="radio" name="motivo" value="Coluna e postura"><span>Coluna e postura</span></label>
+          <label><input type="radio" name="motivo" value="Saúde pélvica"><span>Saúde pélvica</span></label>
+          <label><input type="radio" name="motivo" value="Equilíbrio e maturidade ativa"><span>Equilíbrio e maturidade</span></label>
+          <label><input type="radio" name="motivo" value="Outro motivo"><span>Outro motivo</span></label>
+        </div>
+        <p class="m-error" data-error="1">Escolha uma opção para continuar.</p>
+      </fieldset>
+
+      <!-- Passo 2 -->
+      <fieldset class="m-step" data-step="2">
+        <legend>Quais modalidades te interessam?</legend>
+        <p class="m-hint">Pode marcar mais de uma.</p>
+        <div class="opts chips">
+          <label><input type="checkbox" name="modalidade" value="Fisioterapia"><span>Fisioterapia</span></label>
+          <label><input type="checkbox" name="modalidade" value="Hidroterapia"><span>Hidroterapia</span></label>
+          <label><input type="checkbox" name="modalidade" value="Pilates"><span>Pilates</span></label>
+          <label><input type="checkbox" name="modalidade" value="RPG"><span>RPG</span></label>
+          <label><input type="checkbox" name="modalidade" value="Acupuntura"><span>Acupuntura</span></label>
+          <label><input type="checkbox" name="modalidade" value="Home care"><span>Home care</span></label>
+          <label><input type="checkbox" name="modalidade" value="Ainda não sei — quero uma indicação"><span>Ainda não sei</span></label>
+        </div>
+        <p class="m-error" data-error="2">Marque ao menos uma modalidade.</p>
+      </fieldset>
+
+      <!-- Passo 3 -->
+      <fieldset class="m-step" data-step="3">
+        <legend>Como prefere ser atendido?</legend>
+        <div class="opts two">
+          <label><input type="radio" name="pagamento" value="Convênio"><span>Convênio</span></label>
+          <label><input type="radio" name="pagamento" value="Particular"><span>Particular</span></label>
+        </div>
+        <label class="field" id="planField" hidden>
+          <span>Qual é o seu convênio?</span>
+          <input type="text" name="plano" list="planList" placeholder="Digite o nome do plano">
+          <datalist id="planList"></datalist>
+        </label>
+        <p class="m-sub">Melhor período</p>
+        <div class="opts three">
+          <label><input type="radio" name="periodo" value="Manhã"><span>Manhã</span></label>
+          <label><input type="radio" name="periodo" value="Tarde"><span>Tarde</span></label>
+          <label><input type="radio" name="periodo" value="Noite"><span>Noite</span></label>
+        </div>
+        <p class="m-error" data-error="3">Escolha a forma de atendimento e o período.</p>
+      </fieldset>
+
+      <!-- Passo 4 -->
+      <fieldset class="m-step" data-step="4">
+        <legend>Para quem enviamos o retorno?</legend>
+        <label class="field"><span>Seu nome</span><input type="text" name="nome" autocomplete="name" placeholder="Nome e sobrenome"></label>
+        <label class="field"><span>WhatsApp</span><input type="tel" name="fone" autocomplete="tel" inputmode="numeric" placeholder="(61) 90000-0000"></label>
+        <p class="m-hint">Seus dados são usados apenas para o agendamento.</p>
+        <p class="m-error" data-error="4">Informe seu nome e um WhatsApp válido.</p>
+      </fieldset>
+
+      <div class="m-actions">
+        <button type="button" class="btn btn-ghost-dark" id="prevBtn">← Voltar</button>
+        <button type="button" class="btn btn-dark" id="nextBtn">Continuar →</button>
+        <button type="submit" class="btn btn-lime" id="sendBtn"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg> Enviar no WhatsApp</button>
+      </div>
+    </form>
+
+    <!-- Sucesso -->
+    <div class="m-success" id="success" hidden>
+      <svg class="check" viewBox="0 0 120 120" aria-hidden="true">
+        <circle cx="60" cy="60" r="52" class="check-ring"/>
+        <path d="M38 62 54 77 84 45" class="check-tick"/>
+      </svg>
+      <h3>Tudo certo, <span id="okName">paciente</span>!</h3>
+      <p>Suas respostas foram enviadas para o nosso WhatsApp. Nossa equipe vai confirmar o melhor horário para a sua avaliação.</p>
+      <div class="m-success-actions">
+        <a class="btn btn-lime" id="waAgain" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg> Ir para o WhatsApp novamente</a>
+        <button type="button" class="btn btn-ghost-dark" id="restart">↺ Refazer formulário</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ícones -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35M12.04 21.5h-.01a9.4 9.4 0 0 1-4.8-1.31l-.34-.2-3.57.93.95-3.48-.22-.36a9.43 9.43 0 0 1-1.45-5.03c0-5.2 4.24-9.44 9.45-9.44 2.52 0 4.9.99 6.68 2.77a9.38 9.38 0 0 1 2.76 6.68c0 5.21-4.24 9.44-9.45 9.44M20.08 3.9A11.3 11.3 0 0 0 12.04.57C5.77.57.66 5.67.66 11.95c0 2 .52 3.96 1.52 5.69L.57 23.5l6-1.57a11.36 11.36 0 0 0 5.46 1.39h.01c6.27 0 11.38-5.1 11.38-11.38 0-3.04-1.18-5.9-3.34-8.04"/></symbol>
+</svg>
+
+<script src="js/main.js"></script>
+</body>
+</html>
