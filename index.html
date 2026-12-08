@@ -113,13 +113,42 @@
 </section>
 
 <!-- ============ ESPECIALIDADES ============ -->
-<section class="index" id="especialidades" data-stage="Especialidades" data-alt="420">
+<section class="facets" id="especialidades" data-stage="Especialidades" data-alt="420">
   <div class="sec-head light">
     <p class="kicker reveal">▼ Especialidades</p>
-    <h2 class="split">Doze caminhos. <em>Uma única equipe</em> olhando para você.</h2>
+    <h2 class="split">Doze faces. <em>Uma só montanha</em> de cuidado.</h2>
+    <p class="sec-sub reveal">Cada triângulo é uma especialidade. Juntos, formam o mesmo plano de tratamento — conduzido por uma equipe que conversa entre si. Escolha uma face para explorar.</p>
   </div>
-  <ol class="spec-list" id="specList"></ol>
-  <figure class="spec-float" id="specFloat" aria-hidden="true"><img src="" alt=""></figure>
+
+  <div class="facet-wrap">
+    <article class="facet-stage reveal" id="facetStage" aria-live="polite">
+      <div class="fs-media">
+        <img id="fsImg" src="assets/img/tornozelo.jpg" alt="">
+        <span class="fs-num" id="fsNum">01</span>
+      </div>
+      <div class="fs-body">
+        <p class="fs-cat" id="fsCat"></p>
+        <h3 id="fsTitle"></h3>
+        <p class="fs-desc" id="fsDesc"></p>
+        <p class="fs-label">Indicado para</p>
+        <ul class="fs-for" id="fsFor"></ul>
+        <div class="fs-foot">
+          <div class="fs-nav">
+            <button type="button" id="fsPrev" aria-label="Especialidade anterior">←</button>
+            <span id="fsCount">01 / 12</span>
+            <button type="button" id="fsNext" aria-label="Próxima especialidade">→</button>
+          </div>
+          <button class="btn btn-lime" id="fsCta" data-open-form>Agendar esta especialidade</button>
+        </div>
+      </div>
+    </article>
+
+    <div class="facet-side">
+      <div class="facet-filters reveal" id="facetFilters" role="group" aria-label="Filtrar especialidades"></div>
+      <div class="facet-grid" id="facetGrid"></div>
+      <p class="facet-hint reveal"><span>▲</span> Toque em um triângulo para ver os detalhes</p>
+    </div>
+  </div>
 </section>
 
 <!-- ============ ÁGUA ============ -->

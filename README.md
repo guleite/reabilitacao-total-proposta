@@ -8,7 +8,7 @@ O conceito nasce do próprio logo da clínica — três triângulos que contam a
 - Hero com composição em três triângulos e linhas topográficas animadas
 - Altímetro lateral que acompanha o progresso da rolagem
 - Trilhas de cuidado interativas (gestação, pós-operatório, esporte, coluna, pélvica, maturidade)
-- Índice de especialidades com imagem flutuante que segue o cursor
+- Especialidades em mosaico de 12 triângulos (as "faces da montanha"), com filtros e painel de destaque
 - Hidroterapia com efeito de ondas interativo sobre a foto real da piscina
 - Tour da clínica em formato de elevador, com fotos reais dos ambientes
 - Linha do tempo em perfil de elevação desenhado na rolagem

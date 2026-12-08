@@ -42,19 +42,44 @@
       chips: ['Hidroterapia', 'Vestibular', 'Ginásio', 'Home care'], motivo: 'Equilíbrio e maturidade ativa' }
   ];
 
+  const CATS = { orto: 'Ortopedia & postura', agua: 'Água & movimento', mulher: 'Saúde da mulher', bem: 'Equilíbrio & bem-estar' };
   const SPECS = [
-    ['Fisioterapia ortopédica', 'Traumato-ortopedia', 'tornozelo.jpg', 'Entorses, tendinites, fraturas, artroses e dores articulares. Avaliação funcional detalhada e plano progressivo, do alívio da dor ao fortalecimento.'],
-    ['Hidroterapia', 'Piscina aquecida com ozônio', 'piscina.jpg', 'Exercícios na água aquecida para reduzir o impacto, relaxar a musculatura e antecipar o movimento — ideal no pós-operatório, na dor crônica e para idosos.'],
-    ['Pilates', 'Estúdio com aparelhos', 'pilates-studio.jpg', 'Pilates clínico conduzido por fisioterapeutas: força do centro do corpo, alinhamento e consciência corporal, em aulas com acompanhamento próximo.'],
-    ['RPG', 'Reeducação Postural Global', 'ombro.jpg', 'Método que trata as cadeias musculares de forma global, corrigindo desequilíbrios posturais que geram dores na coluna, no pescoço e nos ombros.'],
-    ['Acupuntura', 'Sala dedicada', 'acupuntura.jpg', 'Complementa o tratamento no controle da dor, da ansiedade e da tensão muscular, em uma sala própria, silenciosa e acolhedora.'],
-    ['Fisioterapia pélvica', 'Urológica e ginecológica', 'gestante-2.jpg', 'Tratamento de incontinência urinária, dor pélvica, disfunções sexuais e recuperação do assoalho pélvico no pós-parto e na menopausa.'],
-    ['Buco-maxilar · ATM', 'Mandíbula e face', 'terapia-manual.jpg', 'Para dor na mandíbula, estalos, bruxismo e dores de cabeça associadas à articulação temporomandibular, em parceria com o seu dentista.'],
-    ['Fisioterapia vestibular', 'Tonturas e equilíbrio', 'ginasio-idoso.jpg', 'Reabilitação de labirintite, vertigens e desequilíbrios, com exercícios que devolvem estabilidade e confiança para se movimentar.'],
-    ['Pré e pós-operatório', 'Ortopédico e reumatológico', 'pos-operatorio.jpg', 'Preparamos o corpo antes da cirurgia e conduzimos a recuperação depois dela, em sintonia com a orientação do seu médico.'],
-    ['Gestantes', 'Pré e pós-parto', 'gestante.jpg', 'Alívio de dores lombares, preparo para o parto e recuperação pós-parto com segurança, incluindo Pilates e hidroterapia adaptados.'],
-    ['Cuidado integrado', 'Nutrição · Psicologia · Psicopedagogia', 'avaliacao.jpg', 'Uma equipe que conversa entre si: nutrição, psicologia e psicopedagogia complementam a reabilitação para resultados mais completos.'],
-    ['Home care', 'Atendimento domiciliar', 'maturidade.jpg', 'Quando sair de casa ainda não é possível, a fisioterapia vai até você — com o mesmo cuidado e a mesma metodologia da clínica.']
+    { short: 'Ortopedia', name: 'Fisioterapia ortopédica e traumato-ortopedia', cat: 'orto', img: 'tornozelo.jpg', mod: 'Fisioterapia',
+      desc: 'Avaliação funcional detalhada e um plano progressivo — do alívio da dor ao fortalecimento — para lesões, fraturas e desgastes articulares.',
+      for: ['Entorses e fraturas', 'Tendinites', 'Artrose', 'Dor no joelho e no ombro'] },
+    { short: 'Hidroterapia', name: 'Hidroterapia em piscina aquecida', cat: 'agua', img: 'piscina.jpg', mod: 'Hidroterapia',
+      desc: 'Exercícios na água aquecida e tratada com ozônio, que reduzem o impacto, relaxam a musculatura e antecipam o movimento.',
+      for: ['Pós-operatório', 'Dor crônica', 'Fibromialgia', 'Idosos'] },
+    { short: 'Pilates', name: 'Pilates clínico', cat: 'agua', img: 'pilates-studio.jpg', mod: 'Pilates',
+      desc: 'Conduzido por fisioterapeutas em estúdio com aparelhos: força do centro do corpo, alinhamento e consciência corporal.',
+      for: ['Dor lombar', 'Postura', 'Gestantes', 'Condicionamento'] },
+    { short: 'RPG', name: 'RPG · Reeducação Postural Global', cat: 'orto', img: 'ombro.jpg', mod: 'RPG',
+      desc: 'Trata as cadeias musculares de forma global para corrigir desequilíbrios que geram dor na coluna, no pescoço e nos ombros.',
+      for: ['Escoliose', 'Hérnia de disco', 'Dor cervical', 'Tensão muscular'] },
+    { short: 'Acupuntura', name: 'Acupuntura', cat: 'bem', img: 'acupuntura.jpg', mod: 'Acupuntura',
+      desc: 'Complementa a reabilitação no controle da dor e da tensão, em uma sala própria, silenciosa e acolhedora.',
+      for: ['Dor crônica', 'Ansiedade', 'Enxaqueca', 'Insônia'] },
+    { short: 'Pélvica', name: 'Fisioterapia pélvica, urológica e ginecológica', cat: 'mulher', img: 'gestante-2.jpg', mod: 'Fisioterapia',
+      desc: 'Tratamento discreto e acolhedor das disfunções do assoalho pélvico, em sala reservada e no tempo de cada paciente.',
+      for: ['Incontinência urinária', 'Dor pélvica', 'Pós-parto', 'Menopausa'] },
+    { short: 'ATM', name: 'Fisioterapia buco-maxilar · ATM', cat: 'bem', img: 'terapia-manual.jpg', mod: 'Fisioterapia',
+      desc: 'Para dores e travamentos da articulação temporomandibular, em parceria com o seu dentista.',
+      for: ['Bruxismo', 'Estalos na mandíbula', 'Dor facial', 'Cefaleia tensional'] },
+    { short: 'Vestibular', name: 'Fisioterapia vestibular', cat: 'bem', img: 'ginasio-idoso.jpg', mod: 'Fisioterapia',
+      desc: 'Exercícios que devolvem estabilidade a quem sofre com tonturas, vertigens e desequilíbrio.',
+      for: ['Labirintite', 'Vertigem', 'Desequilíbrio', 'Risco de quedas'] },
+    { short: 'Pré e pós-op', name: 'Pré e pós-operatório ortopédico e reumatológico', cat: 'orto', img: 'pos-operatorio.jpg', mod: 'Fisioterapia',
+      desc: 'Preparamos o corpo antes da cirurgia e conduzimos a recuperação depois dela, em sintonia com o seu médico.',
+      for: ['Prótese de joelho e quadril', 'Ligamento cruzado', 'Cirurgia de ombro', 'Coluna'] },
+    { short: 'Gestantes', name: 'Fisioterapia para gestantes', cat: 'mulher', img: 'gestante.jpg', mod: 'Pilates',
+      desc: 'Do primeiro trimestre ao pós-parto: alívio de dores, preparo para o parto e retorno seguro às atividades.',
+      for: ['Dor lombar na gravidez', 'Preparo para o parto', 'Diástase', 'Retorno pós-parto'] },
+    { short: 'Integrado', name: 'Nutrição, psicologia e psicopedagogia', cat: 'bem', img: 'avaliacao.jpg', mod: 'Ainda não sei — quero uma indicação',
+      desc: 'Uma equipe multidisciplinar que complementa a reabilitação para resultados mais completos e duradouros.',
+      for: ['Reeducação alimentar', 'Saúde emocional', 'Aprendizagem', 'Cuidado conjunto'] },
+    { short: 'Home care', name: 'Home care · atendimento domiciliar', cat: 'bem', img: 'maturidade.jpg', mod: 'Home care',
+      desc: 'Quando sair de casa ainda não é possível, a fisioterapia vai até você — com a mesma metodologia da clínica.',
+      for: ['Pacientes acamados', 'Pós-alta hospitalar', 'Mobilidade reduzida', 'Idosos'] }
   ];
 
   const LIFT = [
@@ -229,41 +254,67 @@
   })(0);
   $('#trailPanel').addEventListener('mouseenter', () => { if (auto) { auto = false; timer.style.width = '0'; } });
 
-  /* ---------------- ESPECIALIDADES ---------------- */
-  const specList = $('#specList'), sFloat = $('#specFloat'), sImg = $('img', sFloat);
-  SPECS.forEach(([name, short, img, desc], i) => {
-    const li = document.createElement('li'); li.className = 'spec';
-    const n = String(i + 1).padStart(2, '0');
-    li.innerHTML = `
-      <button class="spec-row" aria-expanded="false" data-img="${IMG + img}">
-        <span class="spec-num">${n}</span>
-        <span class="spec-name">${name}</span>
-        <span class="spec-short">${short}</span>
-        <span class="spec-plus" aria-hidden="true">+</span>
-      </button>
-      <div class="spec-detail"><div><div class="spec-detail-in">
-        <span></span>
-        <p><img class="spec-mob-img" src="${IMG + img}" alt="${name}" loading="lazy">${desc}</p>
-      </div></div></div>`;
-    specList.appendChild(li);
-  });
-  $$('.spec-row').forEach(row => {
-    row.addEventListener('click', () => {
-      const li = row.parentElement, open = !li.classList.contains('open');
-      $$('.spec.open').forEach(o => { o.classList.remove('open'); $('.spec-row', o).setAttribute('aria-expanded', 'false'); });
-      li.classList.toggle('open', open); row.setAttribute('aria-expanded', open);
+  /* ---------------- ESPECIALIDADES: mosaico de faces ---------------- */
+  const fGrid = $('#facetGrid'), fFilters = $('#facetFilters'), fImg = $('#fsImg');
+  let fIdx = 0, fCat = 'all';
+  const tiles = SPECS.map((sp, i) => {
+    const b = document.createElement('button');
+    b.type = 'button'; b.className = 'facet';
+    b.setAttribute('aria-label', sp.name);
+    b.innerHTML = `<img src="${IMG + sp.img}" alt="" loading="lazy"><span class="f-txt"><span class="f-num">${String(i + 1).padStart(2, '0')}</span><span class="f-name">${sp.short}</span></span>`;
+    b.style.transitionDelay = (i * 45) + 'ms';
+    b.addEventListener('click', () => {
+      setFacet(i);
+      if (innerWidth <= 1024) { const r = $('#facetStage').getBoundingClientRect(); if (r.top < 0 || r.top > innerHeight * .5) scrollBy({ top: r.top - 100, behavior: 'smooth' }); }
     });
-    if (finePointer) {
-      row.addEventListener('mouseenter', () => { sImg.src = row.dataset.img; sFloat.classList.add('on'); });
-      row.addEventListener('mouseleave', () => sFloat.classList.remove('on'));
-    }
+    fGrid.appendChild(b); return b;
   });
-  specList.addEventListener('mouseleave', () => sFloat.classList.remove('on'));
-  if (finePointer) {
-    let fx = 0, fy = 0, cx = 0, cy = 0;
-    addEventListener('mousemove', e => { fx = e.clientX + 170; fy = e.clientY; });
-    (function follow() { cx += (fx - cx) * .14; cy += (fy - cy) * .14; sFloat.style.left = cx + 'px'; sFloat.style.top = cy + 'px'; requestAnimationFrame(follow); })();
+  function layoutFacets() {
+    const per = innerWidth <= 760 ? 3 : 4;
+    fGrid.style.setProperty('--cols', per + 1);
+    tiles.forEach((t, i) => {
+      const r = Math.floor(i / per), c = i % per;
+      t.style.gridRow = r + 1; t.style.gridColumn = `${c + 1} / span 2`;
+      const up = (r + c) % 2 === 0;
+      t.classList.toggle('up', up); t.classList.toggle('down', !up);
+    });
   }
+  layoutFacets(); addEventListener('resize', debounce(layoutFacets, 150));
+  io.observe(fGrid);
+  setTimeout(() => tiles.forEach(t => t.style.transitionDelay = ''), 2500);
+
+  [['all', 'Todas'], ...Object.entries(CATS)].forEach(([k, label]) => {
+    const b = document.createElement('button'); b.type = 'button'; b.textContent = label;
+    b.setAttribute('aria-pressed', k === 'all');
+    b.addEventListener('click', () => {
+      fCat = k;
+      $$('button', fFilters).forEach(x => x.setAttribute('aria-pressed', x === b));
+      tiles.forEach((t, i) => t.classList.toggle('dim', k !== 'all' && SPECS[i].cat !== k));
+      if (k !== 'all' && SPECS[fIdx].cat !== k) setFacet(SPECS.findIndex(sp => sp.cat === k));
+    });
+    fFilters.appendChild(b);
+  });
+
+  function visibleIdx() { return SPECS.map((sp, i) => i).filter(i => fCat === 'all' || SPECS[i].cat === fCat); }
+  function setFacet(i, first) {
+    fIdx = i; const sp = SPECS[i];
+    tiles.forEach((t, k) => { t.classList.toggle('active', k === i); t.setAttribute('aria-pressed', k === i); });
+    const swap = () => { fImg.src = IMG + sp.img; fImg.alt = sp.name; const done = () => fImg.classList.remove('swap'); fImg.onload = done; if (fImg.complete) done(); };
+    if (first) swap(); else { fImg.classList.add('swap'); setTimeout(swap, 300); }
+    $('#fsNum').textContent = String(i + 1).padStart(2, '0');
+    $('#fsCat').textContent = CATS[sp.cat];
+    $('#fsTitle').textContent = sp.name;
+    $('#fsDesc').textContent = sp.desc;
+    $('#fsFor').innerHTML = sp.for.map(f => `<li>${f}</li>`).join('');
+    $('#fsCount').textContent = `${String(i + 1).padStart(2, '0')} / ${SPECS.length}`;
+    $('#fsCta').dataset.modalidade = sp.mod;
+    const body = $('.fs-body');
+    [...body.children].forEach(c => { c.style.animation = 'none'; void c.offsetWidth; c.style.animation = ''; });
+  }
+  function stepFacet(d) { const v = visibleIdx(); const p = v.indexOf(fIdx); setFacet(v[(p + d + v.length) % v.length]); }
+  $('#fsPrev').addEventListener('click', () => stepFacet(-1));
+  $('#fsNext').addEventListener('click', () => stepFacet(1));
+  setFacet(0, true);
 
   /* ---------------- ÁGUA (ondas em canvas) ---------------- */
   const water = $('#agua'), cv = $('#waterCanvas');
@@ -454,11 +505,12 @@
   const prev = $('#prevBtn'), next = $('#nextBtn'), send = $('#sendBtn');
   let cur = 1, lastFocus = null;
 
-  function openForm(motivo) {
+  function openForm(motivo, modalidade) {
     lastFocus = document.activeElement;
     closeMenu();
     if (!success.hidden) resetForm();
     if (motivo) { const r = $(`input[name="motivo"][value="${motivo}"]`, form); if (r) r.checked = true; }
+    if (modalidade) { const c = $(`input[name="modalidade"][value="${modalidade}"]`, form); if (c) c.checked = true; }
     modal.hidden = false; document.body.classList.add('lock');
     setTimeout(() => { const f = $('.m-step.is-active input', form); f && f.focus({ preventScroll: true }); }, 60);
   }
@@ -468,7 +520,7 @@
   }
   document.addEventListener('click', e => {
     const t = e.target.closest('[data-open-form]');
-    if (t) { e.preventDefault(); openForm(t.dataset.motivo); }
+    if (t) { e.preventDefault(); openForm(t.dataset.motivo, t.dataset.modalidade); }
     if (e.target.closest('[data-close]')) closeForm();
   });
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && !modal.hidden) closeForm(); });
